@@ -36,8 +36,8 @@ modules:
       - cp -a dist/linux-unpacked/* /app/lib/zoom-linux-native/
       # Desktop entry
       - install -Dm644 flatpak/dev.joaopedroferraz.zoomlinuxnative.desktop /app/share/applications/dev.joaopedroferraz.zoomlinuxnative.desktop
-      # App icon (512x512)
-      - install -Dm644 build/icon.png /app/share/icons/hicolor/512x512/apps/dev.joaopedroferraz.zoomlinuxnative.png
+      # App icon
+      - install -Dm644 build/icon.png /app/share/icons/hicolor/1024x1024/apps/dev.joaopedroferraz.zoomlinuxnative.png
       # AppStream metainfo
       - install -Dm644 flatpak/dev.joaopedroferraz.zoomlinuxnative.metainfo.xml /app/share/metainfo/dev.joaopedroferraz.zoomlinuxnative.metainfo.xml
     sources:
