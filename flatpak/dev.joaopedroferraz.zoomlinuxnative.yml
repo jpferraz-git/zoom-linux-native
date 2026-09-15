@@ -37,7 +37,7 @@ modules:
       # Desktop entry
       - install -Dm644 flatpak/dev.joaopedroferraz.zoomlinuxnative.desktop /app/share/applications/dev.joaopedroferraz.zoomlinuxnative.desktop
       # App icon
-      - install -Dm644 build/icon.png /app/share/icons/hicolor/1024x1024/apps/dev.joaopedroferraz.zoomlinuxnative.png
+      - install -Dm644 build/icon_512.png /app/share/icons/hicolor/512x512/apps/dev.joaopedroferraz.zoomlinuxnative.png
       # AppStream metainfo
       - install -Dm644 flatpak/dev.joaopedroferraz.zoomlinuxnative.metainfo.xml /app/share/metainfo/dev.joaopedroferraz.zoomlinuxnative.metainfo.xml
     sources:
