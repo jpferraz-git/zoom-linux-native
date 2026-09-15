@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Zoom Linux Native
 Comment=Unofficial Zoom client for Linux, optimized for Wayland screen sharing
-Exec=zoom-linux-native %U
+Exec=zoom-linux-native.sh %U
 Icon=dev.joaopedroferraz.zoomlinuxnative
 Terminal=false
 Type=Application
